@@ -1,0 +1,5 @@
+--formulario deixar em canal separado ativo sempre
+--deixar log de informação separado tambem
+--------------------------------------------------------
+
+Criar uma autorização para controlar 
